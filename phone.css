@@ -1,0 +1,37 @@
+@media screen and (max-width: 480px) {
+
+    .shell {
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+    }
+
+    .text-center {
+        font-size: 1rem;
+    }
+
+    .display {
+        flex: 1;
+    }
+
+    #display {
+        width: 97%;
+        height: 10rem;
+        font-size: 35px;
+    }
+
+    .dialpad {
+        padding-bottom: 20px;
+    }
+
+    .row {
+        width: 100%;
+        display: flex;
+    }
+
+    .button {
+        Equal margin: 0.2rem;
+        padding: 1.2rem;
+        font-size: 25px;
+    }
+}

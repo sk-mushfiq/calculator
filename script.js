@@ -2,29 +2,29 @@ const display = document.getElementById("display");
 
 function appendToString(operator) {
     display.value += operator;
-    
+
     // Scroll to the left
-    display.scrollLeft = display.scrollWidth;     
+    display.scrollLeft = display.scrollWidth;
 }
 
 function backspace() {
-    display.value = display.value.slice(0,-1);
-    return display.value;       
+    display.value = display.value.slice(0, -1);
+    return display.value;
 }
 
 function clearScreen() {
-    display.value = "";       
+    display.value = "";
 }
 
 function addPercent() {
     let num = 0;
-    let indxOperator = null;
-    if ('+'||'-'||'*'||'/' in display.value) {
-        indxOperator = display.value.lastIndexOf('+'||'-'||'*'||'/');
-        num = display.value.slice( indxOperator + 1);
-        num = eval(num/100);
-        display.value = display.value.slice(0, indxOperator + 1) + num;
-    }  
+    let operatorIndex = null;
+    if ('+' || '-' || '*' || '/' in display.value) {
+        operatorIndex = display.value.lastIndexOf('+' || '-' || '*' || '/');
+        num = display.value.slice(operatorIndex + 1);
+        num = eval(num / 100);
+        display.value = display.value.slice(0, operatorIndex + 1) + num;
+    }
 }
 
 function toNegative() {
@@ -35,7 +35,7 @@ function calculate() {
     try {
         display.value = eval(display.value)
     }
-    catch(err) {
+    catch (err) {
         display.value = "Syntax Error"
     }
 }

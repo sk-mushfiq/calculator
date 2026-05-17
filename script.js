@@ -9,7 +9,6 @@ function appendToString(operator) {
 
 function backspace() {
     display.value = display.value.slice(0, -1);
-    return display.value;
 }
 
 function clearScreen() {
